@@ -15,3 +15,9 @@
 
 ## Learning ontology with LLMs:
 1. [ONTOLEARNER](https://ontolearner.readthedocs.io/index.html) and [hg-repo-chemistry](https://huggingface.co/datasets/SciKnowOrg/ontolearner-chemistry)
+
+# Related Polymer resources
+
+## IUPAC
+1. [Glossary of polymer names](https://web.natur.cuni.cz/~vohlidal/ClassNamesGlossaryICTNS.pdf)
+

@@ -1,4 +1,4 @@
-# Polymer_Ontologies
+# Polymer Ontologies
 
 ## The list of existing polymer ontologies:
 1. [PolyInfo](https://mdr.nims.go.jp/datasets?q=collection%3Aa51b1ec2-8614-47b0-b251-f82c778994db)

@@ -20,4 +20,5 @@
 
 ## IUPAC
 1. [Glossary of polymer names](https://web.natur.cuni.cz/~vohlidal/ClassNamesGlossaryICTNS.pdf)
+2. [Purple book](https://iupac.org/what-we-do/books/purplebook/)
 
